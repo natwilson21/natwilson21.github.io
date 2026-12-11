@@ -1,4 +1,4 @@
-# Natalia Wilson — Portfolio Redesign
+# Natalia Wilson Portfolio 
 
 A responsive, multi-page portfolio built with plain HTML, CSS, and JavaScript for GitHub Pages.
 
